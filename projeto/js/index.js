@@ -1,0 +1,1 @@
+<script src="https://kit.fontawesome.com/9c89692596.js" crossorigin="anonymous"></script>
